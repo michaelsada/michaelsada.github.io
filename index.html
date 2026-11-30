@@ -533,6 +533,34 @@ body{margin:0}
         <p>The bottles' failure points to something else: a different blow-molding design, uneven wall distribution, a different resin, or a defect. I also flagged my own error source. Body mass was only measured to the nearest gram.</p>
       </article>
 
+      <article class="card" id="mpel">
+        <div class="duo">
+          <figure><img class="zoom cover" src="mpel-lab.jpg" alt="Michael in a lab coat and nitrile gloves recording oxide thickness readings at a measurement station in the SJSU MPEL" loading="lazy"></figure>
+          <figure><img class="zoom cover" src="mpel-wafer.jpg" alt="Patterned 12-inch silicon wafer covered in dies, in a clear wafer carrier, with a silicon boule behind it" loading="lazy"></figure>
+        </div>
+        <p class="mono" style="font-size:12.5px;color:var(--ink-2);margin:-4px 0 0">Recording oxide readings (left). A patterned 12-inch wafer from the die-size station, with a silicon boule behind it (right).</p>
+        <p class="k">MatE 153 · Nov 2026 · SJSU MPEL</p>
+        <h3>Semiconductor Lab: Wafers, Thin Films and Diodes</h3>
+        <p>In SJSU's Microelectronics Process Engineering Lab, I gowned up in full PPE and worked through four activities with a team of seven: lab safety and orientation, wafer handling, thin-film measurement, and diode testing.</p>
+        <p><b>Wafers.</b> Handled Si, GaAs and SiC wafers, n-type and p-type, in (100) and (111) orientations, practiced scribing, cleaving and safe disposal of broken wafers, and looked at how die size and wafer diameter drive the cost of each chip.</p>
+        <p><b>Oxide thickness.</b> Calibrated a Filmetrics spectral reflectance system and measured the SiO<sub>2</sub> layer on a silicon wafer at five standard positions, three readings each.</p>
+        <div class="datatable">
+          <table>
+            <thead><tr><th>Position</th><th>Mean thickness</th></tr></thead>
+            <tbody>
+              <tr><td>1 (top)</td><td>2,597 Å</td></tr>
+              <tr><td>2 (center)</td><td>2,609 Å</td></tr>
+              <tr><td>3 (bottom)</td><td>2,630 Å</td></tr>
+              <tr><td>4 (left)</td><td class="hl">2,649 Å</td></tr>
+              <tr><td>5 (right)</td><td>2,603 Å</td></tr>
+              <tr><td><b>All 15 readings</b></td><td><b>2,618 ± 20 Å</b></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Repeat readings at each point agreed within 3 Å, so the spread comes from the film, not the tool: the oxide is about 2% thicker on one side of the wafer.</p>
+        <p><b>LEDs and diodes.</b> Measured I-V curves with an HP 4155 parameter analyzer and ICS Metrics software, and found the turn-on voltage of each device: about 1.20 V for the red LED and 1.75 V for the green.</p>
+      </article>
+
       <article class="card" id="launcher">
         <figure class="vid"><video src="launcher-demo.mp4" poster="launcher-demo-poster.jpg" controls playsinline muted loop preload="metadata"></video><figcaption>Firing at the target.</figcaption></figure>
         <p class="k">First class project · surgical tubing · CNC-cut PVC</p>
@@ -701,7 +729,7 @@ body{margin:0}
         <div><dt>Certification</dt><dd>Certified Additive Manufacturing Fundamentals (CAMF), SME</dd></div>
         <div><dt>CAD</dt><dd>Onshape, Autodesk Inventor, Fusion 360, AutoCAD</dd></div>
         <div><dt>Printing</dt><dd>FDM, PLA &amp; TPU, Cura, G-code, calibration, printer builds and repair</dd></div>
-        <div><dt>Shop &amp; lab</dt><dd>Manual milling and turning, arc and gas welding, metrology to ±0.001", hardness and tensile testing</dd></div>
+        <div><dt>Shop &amp; lab</dt><dd>Manual milling and turning, arc and gas welding, metrology to ±0.001", hardness and tensile testing, thin-film thickness (Filmetrics), I-V testing (HP 4155), wafer scribing and cleaving</dd></div>
       </dl>
     </div>
   </div>
